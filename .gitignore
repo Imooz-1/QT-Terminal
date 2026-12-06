@@ -1,0 +1,11 @@
+__pycache__/
+data_cache/
+state/
+.env
+*.pyc
+build/
+dist/
+build_env/
+*.spec
+*.log
+app_icon.ico
