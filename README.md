@@ -1,6 +1,9 @@
 # QT Terminal
 
 Mon terminal de recherche quant, en Python (Dash + Plotly), branche sur les donnees Yahoo Finance.
+
+![QT Terminal](screenshot.png)
+
 Je le construis petit a petit : chaque ecran est un module independant (`view_*.py`) charge automatiquement par `app.py`.
 
 ## Ecrans
@@ -9,6 +12,7 @@ Je le construis petit a petit : chaque ecran est un module independant (`view_*.
 |---|---|
 | Market | cotations live (bandeau 10 s), intraday 1 min avec VWAP, daily 3 ans, KPIs |
 | Greeks 3D | surfaces 3D de gamma, delta, vega, theta, vanna, charm, vomma (spot x maturite ou spot x vol) |
+| Vol surface / GEX | surface de vol implicite reelle (IV recalculee par Brent), smiles, gamma exposure des dealers, gamma flip |
 
 ## Lancer
 
@@ -29,10 +33,10 @@ Puis ouvrir http://127.0.0.1:8050. Le badge en haut indique d'ou viennent les do
 - `ui.py`
 - `view_greeks.py`
 - `view_market.py`
+- `view_vol.py`
 
 ## Prochaines etapes
 
-- surface de vol implicite et gamma exposure
 - moteur de backtest
 - labo de structuration (Heston, autocall)
 - algo systematique + paper trading
