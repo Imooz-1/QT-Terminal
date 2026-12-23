@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-20
+
+3 strategies (SMA, momentum 12-1, mean reversion), moteur vectorise sans lookahead, frais + slippage, metriques in-sample / out-of-sample, heatmap de robustesse.
+
 ## 2026-12-13
 
 Chaine d'options Yahoo, vol implicite recalculee par Brent, surface 3D, smiles, GEX par strike, profil et gamma flip.
